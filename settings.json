@@ -1,0 +1,13 @@
+{
+  "hours": "0",
+  "minutes": "0",
+  "seconds": "0",
+  "milliseconds": "100",
+  "random_enabled": false,
+  "random_range_ms": "50",
+  "click_button": "Left",
+  "click_type": "Single",
+  "mode": "keyboard",
+  "target_key": null,
+  "topmost": true
+}

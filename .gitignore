@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build artifacts
+build/
+*.spec
+
+dist/*
+!dist/ClickFlow.exe
+
+# Editor
+.vscode/
+.idea/
