@@ -6,7 +6,8 @@ ClickFlow is a full-featured auto clicker and macro recorder built with Python a
 
 ## Preview
 
-Add a screenshot of the app here when ready.
+<img width="501" height="344" alt="image" src="https://github.com/user-attachments/assets/75a306be-9a13-48d3-94d5-089fcbba97d5" />
+
 
 ## Features
 
